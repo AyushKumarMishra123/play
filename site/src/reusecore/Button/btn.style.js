@@ -12,16 +12,16 @@ const ButtonStyle = styled.button`
     min-width: 170px;
     padding: 14px;
     border-radius: 5px;
-    -webkit-transition: 450ms all;
-    transition: 450ms all;
+    -webkit-transition: background-color 200ms ease-in-out, box-shadow 200ms ease-in-out, transform 150ms ease-out;
+    transition: background-color 200ms ease-in-out, box-shadow 200ms ease-in-out, transform 150ms ease-out;
     position: relative;
-    color: ${props => props.theme.white };
+    color: ${props => props.theme.white};
     background-color: #00B39F;
     z-index: 999;
     &:hover,
-    &:focus {
+    &:focus-visible {
         color: white;
-        background: ${props => props.theme.activeColor}; 
+        background-color: ${props => props.theme.activeColor};
         box-shadow: 0 2px 10px ${props => props.theme.whiteFourToBlackFour};
     }
     &:active{

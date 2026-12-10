@@ -146,6 +146,11 @@ export const GlobalStyle = createGlobalStyle`
   section{
     position: relative;
   }
+
+  :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 2px solid ${({ theme }) => theme.text};
+    outline-offset: 3px;
+  }
 `;
 
 
@@ -155,6 +160,11 @@ export const lightTheme = {
   toggleBorder: '#FFF',
   background: '#363537',
   btn: '#FFF',
+  white: '#FFFFFF',
+  activeColor: '#00D3A9',
+  secondaryColor: '#00B39F',
+  whiteFourToBlackFour: 'rgba(0, 0, 0, 0.25)',
+  blackFourToWhiteFour: 'rgba(0, 0, 0, 0.2)',
   zIndex: {
     navbar: 1000,
   },
@@ -165,6 +175,11 @@ export const darkTheme = {
   toggleBorder: '#6B8096',
   background: '#999',
   btn: '#1E2117',
+  white: '#FFFFFF',
+  activeColor: '#00D3A9',
+  secondaryColor: '#00B39F',
+  whiteFourToBlackFour: 'rgba(255, 255, 255, 0.25)',
+  blackFourToWhiteFour: 'rgba(255, 255, 255, 0.2)',
   zIndex: {
     navbar: 1000,
   },
