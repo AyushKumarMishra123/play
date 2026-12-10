@@ -147,7 +147,7 @@ export const GlobalStyle = createGlobalStyle`
     position: relative;
   }
 
-  :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  :where(a, button, input, select, textarea, summary, [tabindex]:not([tabindex="-1"])):focus-visible {
     outline: 2px solid ${({ theme }) => theme.text};
     outline-offset: 3px;
   }
@@ -161,8 +161,14 @@ export const lightTheme = {
   background: '#363537',
   btn: '#FFF',
   white: '#FFFFFF',
+  black: '#1E2117',
   activeColor: '#00D3A9',
   secondaryColor: '#00B39F',
+  caribbeanGreenColor: '#00D3A9',
+  highlightColor: '#EBC017',
+  saffronColor: '#EBC017',
+  lightGrey: '#E6E6E6',
+  whiteToBlack: '#363537',
   whiteFourToBlackFour: 'rgba(0, 0, 0, 0.25)',
   blackFourToWhiteFour: 'rgba(0, 0, 0, 0.2)',
   zIndex: {
@@ -176,8 +182,14 @@ export const darkTheme = {
   background: '#999',
   btn: '#1E2117',
   white: '#FFFFFF',
+  black: '#1E2117',
   activeColor: '#00D3A9',
   secondaryColor: '#00B39F',
+  caribbeanGreenColor: '#00D3A9',
+  highlightColor: '#EBC017',
+  saffronColor: '#EBC017',
+  lightGrey: '#363537',
+  whiteToBlack: '#FAFAFA',
   whiteFourToBlackFour: 'rgba(255, 255, 255, 0.25)',
   blackFourToWhiteFour: 'rgba(255, 255, 255, 0.2)',
   zIndex: {
