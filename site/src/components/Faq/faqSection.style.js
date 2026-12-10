@@ -50,8 +50,8 @@ const FaqSectionWrapper = styled.section`
           outline: none;
         }
         &:focus-visible {
-          outline: 2px solid ${({ theme }) => theme.text};
-          outline-offset: 3px;
+          outline: 2px solid #1E2117;
+          outline-offset: -3px;
         }
       }
     }

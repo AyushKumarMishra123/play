@@ -4,7 +4,7 @@ const FooterWrapper = styled.section`
   padding: 3.1rem 0 3.1rem 0;
   background: #222;
 
-  :where(a, button, [tabindex]:not([tabindex="-1"])):focus-visible {
+  & :where(a, button, [tabindex]:not([tabindex="-1"])):focus-visible {
     outline: 2px solid #ffffff;
     outline-offset: 3px;
   }
